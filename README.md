@@ -23,7 +23,6 @@ BankingSystem/
 ├── Transaction.java
 ├── Main.java
 ├── BankTest.java
-└── README.md
 ```
 
 ## Требования
